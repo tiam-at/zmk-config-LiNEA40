@@ -178,7 +178,7 @@
 &trans  &kp LG(LA(LEFT_ARROW))  &kp UP    &kp LG(LA(RIGHT))  &trans                              &kp DOLLAR         &kp EXCLAMATION  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp MINUS
 &trans  &kp LEFT                &kp DOWN  &kp RIGHT          &trans                              &kp AMPERSAND      &kp AT_SIGN      &kp LEFT_BRACE        &kp RIGHT_BRACE        &lt 4 PLUS
 &trans  &kp LG(LC(LEFT))        &trans    &kp LG(LC(RIGHT))  &trans                              &trans             &trans           &kp LESS_THAN         &kp GREATER_THAN       &kp EQUAL
-&trans  &trans                  &trans    &trans             &trans  &trans    &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES                   &trans                &trans                 &kp LG(LS(NUMBER_4))
+&trans  &trans                  &trans    &trans             &trans  &trans    &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES                   &trans                &kp A                  &kp LG(LS(NUMBER_4))
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_LEFT SCRL_RIGHT>;
